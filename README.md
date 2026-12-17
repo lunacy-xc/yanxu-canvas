@@ -2,6 +2,14 @@
 
 [打开画布](https://lunacy-xc.github.io/yanxu-canvas/)
 
+[中文](https://lunacy-xc.github.io/yanxu-canvas/?lang=zh) · [English](https://lunacy-xc.github.io/yanxu-canvas/?lang=en) · [한국어](https://lunacy-xc.github.io/yanxu-canvas/?lang=ko)
+
+点击顶部的语言按钮，在中文、英语和韩语之间切换。浏览器会记住上次选择，带有语言标记的链接会优先打开指定版本。切换语言保留输入，不会调用 AI。新生成的 AI 总结使用当前语言，已保存的正文、署名、留言、原文引用和已生成的报告保持原文。
+
+Use the language menu at the top to switch languages while you write. Your answers and comments stay in their original language. New AI reviews follow the selected language.
+
+상단의 언어 버튼을 눌러 작성 중에도 언어를 바꿀 수 있습니다. 답변과 댓글은 원문으로 유지되며 새 AI 검토 보고서는 선택한 언어로 생성됩니다.
+
 输入课题组名称，英文不区分大小写。新画布一次只显示一个问题，第一次打开会展示一条美术馆导视的回答示例。「案例教学」可以随时打开。
 
 ## 逐题梳理研究方向
